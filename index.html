@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flashcard Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠JavaScript Flashcards</h1>
+
+    <div class="flashcard" id="flashcard">
+      <div class="front" id="front">
+        <div id="question" class="text"></div>
+        <div id="options"></div>
+      </div>
+
+      <div class="back" id="back">
+        <div>
+          <h3>Correct answer</h3>
+          <p id="correct-answer"></p>
+          <h4>Explanation</h4>
+          <p id="explanation"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+    </div>
+
+    <p id="progress"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
